@@ -7,7 +7,7 @@ The dashboard helps organizations understand purchasing patterns, optimize procu
 
 Click the link below to download the complete Power BI report:
 
-👉 Download PBIX Report (170MB)
+👉 https://drive.google.com/drive/folders/1yqitjJ8-IUddZZJv0BiYqYvpPyGqC0SC?usp=sharing
 
 📊 Key Metrics
 
